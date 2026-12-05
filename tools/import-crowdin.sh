@@ -28,13 +28,16 @@ for dir in $SRC/*/; do
   if [[ $deslang == 'en' ]]; then
     continue
   fi
+  if [[ ! -d "$DES/$deslang" ]]; then
+    continue
+  fi
   # ubo
-  mkdir -p "$DES/$deslang/" && cp "$SRC/$srclang/messages.json" "$DES/$deslang/"
+  cp "$SRC/$srclang/messages.json" "$DES/$deslang/"
   # ubo lite
-  mkdir -p "$DESMV3/$deslang/" && cp "$SRC/$srclang/uBO-Lite/messages.json" "$DESMV3/$deslang/"
-  # descriptions
-  #cp "$SRC/$srclang/description.txt" "./dist/description/description-${deslang}.txt"
-  cp "$SRC/$srclang/uBO-Lite/webstore.txt" "./platform/mv3/description/webstore.$deslang.txt"
+  if [[ -d "$DESMV3/$deslang" ]]; then
+    cp "$SRC/$srclang/uBO-Lite/messages.json" "$DESMV3/$deslang/"
+    cp "$SRC/$srclang/uBO-Lite/webstore.txt" "./platform/mv3/description/webstore.$deslang.txt"
+  fi
 done
 
 # Output files with possible misuse of `$`, as this can lead to severe
