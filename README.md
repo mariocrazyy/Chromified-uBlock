@@ -28,7 +28,7 @@ Designed for Chromium-based browsers.
 
 ## License
 
-Based on GPL-3.0-licensed software. See [LICENSE.txt](LICENSE.txt) for licensing information.
+Based on GPL-3.0-licensed software. See [LICENSE](LICENSE) for licensing information.
 
 ---
 
