@@ -1,0 +1,32 @@
+{
+  "name": "chromified-ublock",
+  "version": "1.0.0",
+  "description": "Chromified uBlock development tools",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint --no-warn-ignored --ignore-pattern \"**/lib/\" --ignore-pattern \"**/npm/\" -- \"./src/js/*.js\" \"./src/js/**/*.js\" \"./**/*.json\" \"./platform/**/*.js\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mariocrazyy/Chromified-uBlock.git"
+  },
+  "author": "mario_crazyy",
+  "license": "GPLv3",
+  "bugs": {
+    "url": "https://github.com/mariocrazyy/Chromified-uBlock/issues"
+  },
+  "homepage": "https://github.com/mariocrazyy/Chromified-uBlock#readme",
+  "engines": {
+    "node": ">=22",
+    "npm": ">=11"
+  },
+  "devDependencies": {
+    "@eslint/compat": "^1.2.4",
+    "@eslint/js": "^9.17.0",
+    "@eslint/json": "^0.13.1",
+    "eslint": "^9.34.0",
+    "eslint-formatter-compact": "^8.40.0",
+    "globals": "^15.14.0"
+  }
+}

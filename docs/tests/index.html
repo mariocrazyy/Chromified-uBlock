@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chromified uBlock // Tests</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 48px;
+        background: #101114;
+        color: #d4d4d8;
+        font-family: Consolas, "Courier New", monospace;
+    }
+
+    main {
+        max-width: 900px;
+        margin: 55px auto;
+    }
+
+    .label {
+        color: #737780;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+    }
+
+    h1 {
+        color: #f1f1f3;
+        font-size: 27px;
+        margin: 18px 0 8px;
+    }
+
+    .description {
+        color: #858891;
+        font-size: 13px;
+        line-height: 1.8;
+        margin-bottom: 35px;
+    }
+
+    .notice {
+        background: #15171c;
+        border: 1px solid #292b31;
+        border-left: 3px solid #527da8;
+        padding: 15px 18px;
+        color: #9297a1;
+        font-size: 12px;
+        line-height: 1.8;
+        margin-bottom: 38px;
+    }
+
+    .section-title {
+        border-bottom: 1px solid #292b31;
+        padding-bottom: 12px;
+        color: #a1a1aa;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-top: 30px;
+    }
+
+    .item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        padding: 16px 14px;
+        border: 1px solid #292b31;
+        margin-top: 9px;
+        background: #15161a;
+        text-decoration: none;
+        color: #d4d4d8;
+        font-size: 13px;
+        transition: border-color 0.15s;
+    }
+
+    .item:hover {
+        border-color: #527da8;
+    }
+
+    .item span:last-child {
+        color: #777e89;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    footer {
+        margin-top: 60px;
+        padding-top: 15px;
+        border-top: 1px solid #292b31;
+        color: #666b75;
+        font-size: 11px;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 20px;
+        }
+
+        main {
+            margin-top: 35px;
+        }
+    }
+</style>
+</head>
+
+<body>
+<main>
+    <div class="label">Chromified uBlock / Development / QA</div>
+
+    <h1>Test Suite</h1>
+    <div class="description">
+        Cosmetic filtering, scriptlet injection and performance testing.
+    </div>
+
+    <div class="notice">
+        <strong>NOTICE //</strong><br>
+        Some tests are hosted through raw.githack.com to ensure
+        secondary resources, including WebAssembly modules, load correctly.
+        WebAssembly streaming requires same-origin-compatible resource loading.
+        <br><br>
+        Reference:
+        <a href="https://github.com/WebAssembly/design/blob/master/Web.md#webassemblyinstantiatestreaming"
+           style="color:#83a9d1;">WebAssembly documentation</a>
+    </div>
+
+    <div class="section-title">01 / Cosmetic & Scriptlet Tests</div>
+
+    <a class="item" href="css-selector-based-cosmetic-filters.html">
+        <span>CSS selector-based cosmetic filters</span>
+        <span>HTML →</span>
+    </a>
+
+    <a class="item" href="procedural-cosmetic-filters.html">
+        <span>Procedural cosmetic filters</span>
+        <span>HTML →</span>
+    </a>
+
+    <a class="item" href="procedural-html-filters.html">
+        <span>Procedural HTML filters</span>
+        <span>HTML →</span>
+    </a>
+
+    <a class="item" href="scriptlet-injection-filters-1.html">
+        <span>Scriptlet injection / no-setTimeout-if</span>
+        <span>HTML →</span>
+    </a>
+
+    <div class="section-title">02 / HNTrie Tests & Benchmarks</div>
+
+    <a class="item" href="https://raw.githack.com/gorhill/uBlock/master/docs/tests/hntrie-test.html">
+        <span>HNTrie: Tests</span>
+        <span>EXTERNAL →</span>
+    </a>
+
+    <a class="item" href="https://raw.githack.com/gorhill/uBlock/master/docs/tests/hnset-benchmark.html">
+        <span>HNTrie: Small to medium set benchmarks</span>
+        <span>EXTERNAL →</span>
+    </a>
+
+    <a class="item" href="https://raw.githack.com/gorhill/uBlock/master/docs/tests/hnbigset-benchmark.html">
+        <span>HNTrie: Small to large set benchmarks</span>
+        <span>EXTERNAL →</span>
+    </a>
+
+    <footer>
+        CHROMIFIED UBLOCK // TEST ENVIRONMENT
+    </footer>
+</main>
+</body>
+</html>
