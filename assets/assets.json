@@ -3,7 +3,7 @@
 		"content": "internal",
 		"updateAfter": 13,
 		"contentURL": [
-			"https://raw.githubusercontent.com/imputnet/uBlock/refs/heads/main/assets/assets.json",
+			"https://raw.githubusercontent.com/mariocrazyy/Chromified-uBlock/refs/heads/main/assets/assets.json",
 			"assets/assets.json"
 		]
 	},
@@ -31,8 +31,8 @@
 	"helium-annoyances": {
 		"content": "filters",
 		"group": "default",
-		"parent": "Helium filters",
-		"title": "Helium filters – Annoyances",
+		"parent": "Chromified Filters",
+		"title": "Chromified Filters – Annoyances",
 		"tags": "annoyances",
 		"contentURL": [
 			"https://raw.githubusercontent.com/imputnet/helium-services/main/filters/helium-annoyances.txt",
@@ -42,8 +42,8 @@
 	"helium-unbreak": {
 		"content": "filters",
 		"group": "default",
-		"parent": "Helium filters",
-		"title": "Helium filters – Unbreak",
+		"parent": "Chromified Filters",
+		"title": "Chromified Filters – Unbreak",
 		"contentURL": [
 			"https://raw.githubusercontent.com/imputnet/helium-services/main/filters/helium-unbreak.txt",
 			"assets/helium/unbreak.txt"

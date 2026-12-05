@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "În sfârșit, un blocant eficient. Are un impact mic asupra procesorului și memoriei.",
+    "message": "Blocare reclame în Chromium cu reguli dinamice uBlock Origin, liste personalizate și excepții per site.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

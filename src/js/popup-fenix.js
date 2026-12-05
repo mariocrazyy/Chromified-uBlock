@@ -600,18 +600,10 @@ const renderPopup = function() {
 
     // The hostname information below the power switch
     {
-        const [ elemHn, elemDn ] = qs$('#hostname').children;
-        const { pageDomain, pageHostname } = popupData;
-        if ( pageDomain !== '' ) {
-            dom.text(elemDn, safePunycodeToUnicode(pageDomain));
-            dom.text(elemHn, pageHostname !== pageDomain
-                ? safePunycodeToUnicode(pageHostname.slice(0, -pageDomain.length - 1)) + '.'
-                : ''
-            );
-        } else {
-            dom.text(elemDn, '');
-            dom.text(elemHn, '');
-        }
+        const [ elemName, elemHostname ] = qs$('#hostname').children;
+        const pageHostname = (popupData.pageHostname || '').replace(/^www\./, '');
+        dom.text(elemName, popupData.appName);
+        dom.text(elemHostname, safePunycodeToUnicode(pageHostname));
     }
 
     const canPick = popupData.canElementPicker && isTrustedSite !== true;

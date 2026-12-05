@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "終於有一款高效能的封鎖工具。對 CPU 和記憶體的占用極低。",
+    "message": "適用於 Chromium 的進階廣告封鎖，支援 uBlock Origin 動態規則、自訂篩選清單與各網站例外設定。",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

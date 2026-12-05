@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "Sonunda, etkili bir engelleyici. İşlemciyi ve belleği yormaz.",
+    "message": "uBlock Origin dinamik kuralları, özel filtre listeleri ve siteye özel istisnalarla Chromium için gelişmiş reklam engelleme.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

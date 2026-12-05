@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "高効率ブロッカーついに登場。CPU とメモリーに負担をかけません。",
+    "message": "uBlock Origin の動的ルール、カスタムフィルターリスト、サイトごとの例外に対応した Chromium 向けの高度な広告ブロック。",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

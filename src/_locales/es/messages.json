@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "Por fin, un bloqueador eficiente con uso mínimo de procesador y memoria.",
+    "message": "Bloqueo de anuncios para Chromium con reglas dinámicas, listas personalizadas y excepciones por sitio de uBlock Origin.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

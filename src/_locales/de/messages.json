@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "Ein effizienter Blocker mit geringer CPU- und Speicherauslastung.",
+    "message": "Erweiterte Werbeblockierung für Chromium mit dynamischen Regeln von uBlock Origin, eigenen Filterlisten und Ausnahmen pro Website.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "Eindelijk, een efficiënte blokker. Gebruikt weinig processorkracht en geheugen.",
+    "message": "Advertentieblokkering voor Chromium met dynamische uBlock Origin-regels, aangepaste lijsten en uitzonderingen per site.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

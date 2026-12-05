@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "Finally, an efficient blocker. Easy on CPU and memory.",
+    "message": "Advanced Chromium ad blocking with uBlock Origin's dynamic rules, custom filter lists, and per-site exceptions.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

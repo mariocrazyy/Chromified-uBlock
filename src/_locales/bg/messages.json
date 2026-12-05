@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "Най-накрая, ефективен блокер. Щадящ процесора и паметта.",
+    "message": "Разширено блокиране на реклами за Chromium с динамични правила на uBlock Origin, персонализирани филтри и изключения за всеки сайт.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

@@ -524,7 +524,8 @@ let assetSourceRegistry = Object.create(null);
 let assetSourceRegistryKey;
 
 const assetSourceRegistryKeyFor = location =>
-    `assetSourceRegistry:${location}`;
+    `assetSourceRegistry:${location}` +
+    ( location === µb.assetsJsonPath ? `:${vAPI.app.version}` : '' );
 
 function getAssetSourceRegistry() {
     if ( assetSourceRegistryPromise === undefined ) {

@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "一款高效的网络请求过滤工具，占用极低的内存和 CPU。",
+    "message": "适用于 Chromium 的高级广告拦截，支持 uBlock Origin 动态规则、自定义过滤列表和按网站设置例外。",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

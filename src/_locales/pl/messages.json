@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "Nareszcie skuteczny bloker charakteryzujący się niskim użyciem procesora i pamięci.",
+    "message": "Blokowanie reklam w Chromium: dynamiczne reguły uBlock Origin, własne listy filtrów i wyjątki dla witryn.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

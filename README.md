@@ -7,9 +7,11 @@ A customized fork of [uBlock Origin](https://github.com/gorhill/uBlock), designe
 ### Customizations
 - **Custom Branding** — Replaced uBlock Origin branding with Chromified uBlock.
 - **Updated Interface Text** — Updated visible names, titles, descriptions, and localization strings.
-- **Website Whitelist** — Manage websites that bypass filtering.
-- **Frequently Blocked Domains** — View domains with the highest number of blocked requests.
-- **Dynamic Toolbar Title** — Displays the current website alongside the extension name.
+- **Most Blocked Domains** — Dashboard ranking based on existing counts from currently open tabs; this is not an all-time history.
+- **Dynamic Toolbar Title** — Shows the extension name and active hostname in the toolbar tooltip and popup header.
+
+### Existing uBlock Functionality
+- **Trusted Sites** — uBlock's built-in site whitelist, managed from the popup or dashboard and saved locally.
 
 ### Additional Filtering Features
 - **Custom Filter Lists** — Additional filtering rules.

@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "Äntligen en effektiv blockerare. Lätt för både processor och minne.",
+    "message": "Avancerad annonsblockering för Chromium med dynamiska regler från uBlock Origin, anpassade filterlistor och undantag per webbplats.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

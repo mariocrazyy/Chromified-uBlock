@@ -4,7 +4,7 @@
     "description": "extension name."
   },
   "extShortDesc": {
-    "message": "Наконец-то, быстрый и эффективный блокировщик для браузеров.",
+    "message": "Блокировка рекламы в Chromium: динамические правила uBlock Origin, списки фильтров и исключения для сайтов.",
     "description": "this will be in the Chrome web store: must be 132 characters or less"
   },
   "dashboardName": {

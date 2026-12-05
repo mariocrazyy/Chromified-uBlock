@@ -114,15 +114,21 @@ body.needSave #revertRules {
     visibility: visible;
     }
 #hostname {
+    align-items: center;
     background-color: var(--popup-toolbar-surface);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--popup-gap-thin) var(--popup-gap);
+    justify-content: center;
     margin: 0;
-    padding: var(--popup-gap-thin) 0;
-    text-align: center;
+    padding: var(--popup-gap-thin);
     white-space: normal;
 
     }
 #hostname > span {
-    word-break: break-all;
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
     }
 #hostname > span + span {
     font-weight: 600;
